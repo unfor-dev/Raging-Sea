@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    overflow: hidden;
+    background: #0a0a1a;
+}
+
+.webgl {
+    position: fixed;
+    top: 0;
+    left: 0;
+    outline: none;
+}
+
+/* Minimal Loader - Dark Ocean Theme */
+.loader-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, #0a0a1a 0%, #0d1525 50%, #1a3050 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+.loader-overlay.loaded {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.loader-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Progress bar */
+.loader-progress-container {
+    width: 200px;
+    height: 1px;
+    background: rgba(100, 150, 200, 0.15);
+    border-radius: 1px;
+    overflow: hidden;
+}
+
+.loader-progress {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #2a5a8a, #4a8ab0, #6ab0d0);
+    border-radius: 1px;
+    transition: width 0.2s ease-out;
+    box-shadow: 0 0 10px rgba(100, 180, 220, 0.5);
+}
+
+/* Percentage */
+.loader-percentage {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 11px;
+    font-weight: 300;
+    color: rgba(150, 180, 210, 0.6);
+    letter-spacing: 3px;
+}
